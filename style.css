@@ -1,0 +1,58 @@
+/* General Layout */
+body { font-family: 'Times New Roman', serif; margin: 0; background: #f8fafc; }
+.app-container { display: flex; flex-direction: row; }
+
+/* Mobile View Toggle */
+.mobile-nav { 
+    display: none; 
+    position: sticky; 
+    top: 0; 
+    background: #0f172a; 
+    padding: 10px; 
+    z-index: 100; 
+    text-align: center;
+}
+#view-toggle { background: #38bdf8; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold; cursor: pointer; }
+
+/* Editor Sidebar */
+.editor { 
+    width: 400px; 
+    background: #0f172a; 
+    color: white; 
+    padding: 20px; 
+    height: 100vh; 
+    overflow-y: auto; 
+    box-sizing: border-box; 
+}
+.header-area { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.download-btn-top { background: #22c55e; border: none; color: white; padding: 8px 12px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+.section-group { background: #1e293b; padding: 12px; border-radius: 6px; margin-bottom: 12px; }
+.section-group h3 { font-size: 11px; color: #38bdf8; margin-bottom: 8px; text-transform: uppercase; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 8px; border-radius: 4px; border: 1px solid #334155; background: #020617; color: white; box-sizing: border-box; }
+.flex-row, .cert-row { display: flex; gap: 5px; }
+
+/* CV Preview */
+.preview { flex-grow: 1; padding: 20px; display: flex; justify-content: center; overflow-y: auto; height: 100vh; }
+.cv-page { width: 210mm; background: white; padding: 20mm; min-height: 297mm; box-shadow: 0 0 15px rgba(0,0,0,0.1); color: black; box-sizing: border-box; }
+.cv-main-title { text-align: center; text-decoration: underline; font-size: 22pt; margin-bottom: 20pt; font-weight: bold; }
+.cv-section-header { font-size: 12pt; border-bottom: 1px solid black; padding-bottom: 2px; margin-top: 15pt; font-weight: bold; text-transform: uppercase; }
+.personal-table { width: 100%; border-collapse: collapse; margin-top: 10pt; }
+.personal-table td { padding: 4pt 0; font-size: 11pt; vertical-align: top; }
+.personal-table td:first-child { width: 150px; font-weight: bold; }
+.cv-list { list-style: none; padding: 0; margin-top: 10pt; }
+.cv-list li { font-size: 11pt; margin-bottom: 5pt; display: flex; justify-content: space-between; }
+.cv-list-ordered { padding-left: 20pt; margin-top: 10pt; }
+.cv-list-ordered li { font-size: 11pt; margin-bottom: 5pt; }
+.content-block { font-size: 11pt; white-space: pre-wrap; margin-top: 5pt; }
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+    .app-container { flex-direction: column; }
+    .editor { width: 100%; height: auto; }
+    .preview { width: 100%; height: auto; margin-top: 20px; padding: 10px; }
+    .cv-page { width: 100%; padding: 10mm; min-height: auto; font-size: 10pt; }
+    .mobile-nav { display: block; }
+    .hidden-mobile { display: none; }
+}
+
+.hidden { display: none !important; }
